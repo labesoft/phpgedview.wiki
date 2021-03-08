@@ -1,6 +1,6 @@
 # Welcome to the phpgedview wiki for Raspberry Pi!
 
-For the initial installation here is how to do it (as decribed here at issue #4):
+For the initial installation here is how to do it (as decribed at issue [#5](https://github.com/labesoft/phpgedview/issues/5)):
 
 ## Install Ubuntu with Raspberry Pi Imager
 
